@@ -1,0 +1,70 @@
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 700px;
+    padding: 20px;
+    background: linear-gradient(135deg, #e8eaf6, #fce4ec);
+}
+
+#section-login {
+    width: 400px;
+    max-width: 100%;
+}
+
+.card-login {
+    border-radius: 10px;
+    padding: 10px 20px;
+}
+
+.icone-login {
+    font-size: 40px;
+    width: 40px;
+    height: 40px;
+    color: #3f51b5;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    margin-top: 15px;
+}
+
+mat-form-field {
+    width: 100%;
+}
+
+mat-icon[matPrefix] {
+    margin: 0 8px;
+}
+
+.btn-entrar {
+    height: 45px;
+    font-size: 16px;
+}
+
+.mensagem {
+    margin: 15px 0 0;
+    text-align: center;
+    color: #d32f2f;
+}
+
+.mensagem.sucesso {
+    color: #2e7d32;
+}
+
+.links {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.links a {
+    color: #3f51b5;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}

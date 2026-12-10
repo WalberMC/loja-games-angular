@@ -1,0 +1,33 @@
+<mat-toolbar color="primary">
+    <span><a routerLink="inicio"><img src="./assets/img/logo.png" alt="Logo LH Games"></a></span>
+    <span class="marca"><a routerLink="inicio">LH Games</a></span>
+
+    <span class="links-desktop">
+        <a routerLink="inicio" routerLinkActive="ativo">
+            <mat-icon>sports_esports</mat-icon> Produtos
+        </a>
+    </span>
+
+    <span class="example-spacer"></span>
+
+    <span class="links-desktop">
+        <a routerLink="login" routerLinkActive="ativo">
+            <mat-icon>login</mat-icon> Login
+        </a>
+    </span>
+
+    <!-- Menu do Angular Material para telas pequenas -->
+    <button mat-icon-button class="botao-mobile" [matMenuTriggerFor]="menuMobile" aria-label="Abrir menu">
+        <mat-icon>menu</mat-icon>
+    </button>
+    <mat-menu #menuMobile="matMenu">
+        <button mat-menu-item routerLink="inicio">
+            <mat-icon>sports_esports</mat-icon>
+            <span>Produtos</span>
+        </button>
+        <button mat-menu-item routerLink="login">
+            <mat-icon>login</mat-icon>
+            <span>Login</span>
+        </button>
+    </mat-menu>
+</mat-toolbar>

@@ -1,0 +1,45 @@
+<main>
+    <section id="section-login">
+        <mat-card class="card-login">
+            <mat-card-header>
+                <mat-icon mat-card-avatar class="icone-login">account_circle</mat-icon>
+                <mat-card-title>Login</mat-card-title>
+                <mat-card-subtitle>Acesse sua conta da LH Games</mat-card-subtitle>
+            </mat-card-header>
+
+            <mat-card-content>
+                <form (ngSubmit)="entrar()">
+
+                    <mat-form-field appearance="outline">
+                        <mat-label>Usuário</mat-label>
+                        <mat-icon matPrefix>person</mat-icon>
+                        <input matInput type="text" name="usuario" placeholder="email@exemplo.com"
+                            [(ngModel)]="usuario" autocomplete="username">
+                    </mat-form-field>
+
+                    <mat-form-field appearance="outline">
+                        <mat-label>Senha</mat-label>
+                        <mat-icon matPrefix>lock</mat-icon>
+                        <input matInput [type]="esconderSenha ? 'password' : 'text'" name="senha"
+                            placeholder="senha" [(ngModel)]="senha" autocomplete="current-password">
+                        <button mat-icon-button matSuffix type="button" (click)="alternarSenha()"
+                            [attr.aria-label]="esconderSenha ? 'Mostrar senha' : 'Ocultar senha'">
+                            <mat-icon>{{ esconderSenha ? 'visibility_off' : 'visibility' }}</mat-icon>
+                        </button>
+                    </mat-form-field>
+
+                    <button mat-raised-button color="primary" type="submit" class="btn-entrar">
+                        Entrar
+                    </button>
+
+                    <p class="mensagem" *ngIf="mensagem" [class.sucesso]="sucesso">{{ mensagem }}</p>
+
+                    <div class="links">
+                        <a href="#" (click)="$event.preventDefault()">Esqueci minha senha</a>
+                        <a href="#" (click)="$event.preventDefault()">Criar conta</a>
+                    </div>
+                </form>
+            </mat-card-content>
+        </mat-card>
+    </section>
+</main>

@@ -1,0 +1,59 @@
+mat-toolbar {
+    height: 70px;
+}
+
+.example-spacer {
+    flex: 1 1 auto;
+}
+
+span {
+    padding: 10px;
+}
+
+img {
+    height: 50px;
+    width: 50px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.marca a {
+    font-weight: bold;
+    font-size: 22px;
+}
+
+.links-desktop a {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 16px;
+}
+
+.links-desktop a:hover,
+.links-desktop a.ativo {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.botao-mobile {
+    display: none;
+}
+
+/* Em telas pequenas os links viram um menu (mat-menu) */
+@media (max-width: 600px) {
+    .links-desktop {
+        display: none;
+    }
+
+    .botao-mobile {
+        display: inline-flex;
+    }
+
+    .marca a {
+        font-size: 18px;
+    }
+}

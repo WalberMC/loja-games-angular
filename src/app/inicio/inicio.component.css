@@ -1,0 +1,110 @@
+main {
+    min-height: 500px;
+}
+
+/* Banner */
+#section-banner {
+    min-height: 400px;
+}
+
+#section-banner img {
+    height: 500px;
+    object-fit: cover;
+}
+
+/* Promoções */
+#section-promocoes {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 20px 10px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-top: 5px;
+}
+
+mat-grid-list {
+    margin: 10px 0px;
+}
+
+mat-grid-tile {
+    padding: 2px;
+    border-radius: 30px;
+}
+
+.card-jogo {
+    position: relative;
+    width: 320px;
+    max-width: 400px;
+    height: 530px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-jogo img {
+    height: 300px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.selo-desconto {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #d32f2f;
+    color: white;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 20px;
+    z-index: 1;
+}
+
+mat-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 12px;
+}
+
+mat-card-content p {
+    text-align: center;
+    margin: 8px 0 0;
+}
+
+mat-card-actions {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.precos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.preco-antigo {
+    color: gray;
+    text-decoration: line-through;
+}
+
+.preco {
+    color: red;
+    font-size: 26px;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* Telas pequenas */
+@media (max-width: 700px) {
+    #section-banner {
+        min-height: auto;
+    }
+
+    #section-banner img {
+        height: 220px;
+    }
+}
