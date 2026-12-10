@@ -1,5 +1,7 @@
 # LH Games – Loja de Jogos em Angular
 
+Readme feito pelo Claude!
+
 Projeto da **Atividade 1 – Implementação da Tela Inicial do site da loja de Jogos no Angular**
 (SENAI – UC Interação com APIs).
 
